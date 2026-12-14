@@ -1,4 +1,4 @@
-Installation
+Installation guide
 
 1. Update your system
 
